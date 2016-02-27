@@ -1,5 +1,3 @@
-## AAR file repository on Github
-
 ### Producer (AKA Happening Lib)
 1. Change `version = 'x.x.x'` in `Happening/happening/build.gradle` to the correct version.
 2. Run `./gradlew clean build uploadArchives` in terminal
